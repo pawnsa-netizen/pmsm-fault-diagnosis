@@ -1,0 +1,3 @@
+-r requirements-notebooks.txt
+tensorflow>=2.16,<2.21
+pyts>=0.13,<0.14
